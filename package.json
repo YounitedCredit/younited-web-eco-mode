@@ -23,7 +23,7 @@
     "@angular/compiler-cli": "~20.1.0",
     "@angular/language-service": "~20.1.0",
     "@eslint/js": "^9.8.0",
-    "@nx/angular": "21.3.1",
+    "@nx/angular": "21.6.10",
     "@nx/cypress": "21.3.1",
     "@nx/eslint": "21.3.1",
     "@nx/eslint-plugin": "21.3.1",
